@@ -1,0 +1,21 @@
+name: Markdown Quality Check
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  markdown-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: List project files
+        run: find . -maxdepth 3 -type f | sort
+      - name: Validate required files
+        run: |
+          test -f README.md
+          test -f reports/report.md
+          test -f linkedin/linkedin-post.md
+          test -f portfolio/project-card.md

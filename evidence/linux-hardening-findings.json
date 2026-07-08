@@ -1,0 +1,44 @@
+[
+  {
+    "id": "LIN-001",
+    "title": "SSH Password Authentication Enabled",
+    "severity": "High",
+    "mapping": "CIS 5.2",
+    "evidence": "Sample sshd_config allows password authentication for remote access."
+  },
+  {
+    "id": "LIN-002",
+    "title": "Root SSH Login Not Explicitly Disabled",
+    "severity": "High",
+    "mapping": "CIS 5.2",
+    "evidence": "PermitRootLogin is not set to no in the sample baseline."
+  },
+  {
+    "id": "LIN-003",
+    "title": "Firewall Default Deny Missing",
+    "severity": "Medium",
+    "mapping": "CIS 3.5",
+    "evidence": "UFW policy does not show default deny inbound rule."
+  },
+  {
+    "id": "LIN-004",
+    "title": "Auditd Rules Incomplete",
+    "severity": "Medium",
+    "mapping": "CIS 4.1",
+    "evidence": "Privileged command monitoring is partially configured."
+  },
+  {
+    "id": "LIN-005",
+    "title": "Password Aging Policy Weak",
+    "severity": "Medium",
+    "mapping": "CIS 5.4",
+    "evidence": "PASS_MAX_DAYS exceeds recommended enterprise baseline."
+  },
+  {
+    "id": "LIN-006",
+    "title": "Unused Service Enabled",
+    "severity": "Low",
+    "mapping": "CIS 2.2",
+    "evidence": "Sample service inventory includes avahi-daemon on a server profile."
+  }
+]
